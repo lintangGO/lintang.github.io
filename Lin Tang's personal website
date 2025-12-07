@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Lin Tang</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 800px; margin: auto; padding: 40px; }
+        nav a { margin-right: 18px; text-decoration: none; font-weight: bold; }
+        h1 { margin-top: 0; }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="research.html">Research</a>
+    <a href="teaching.html">Teaching</a>
+    <a href="others.html">Others</a>
+</nav>
+
+<h1>Lin Tang</h1>
+<p>Welcome to my personal website! </p>
+
+</body>
+</html>
